@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahnoor 2027 | Admin Panel</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <!-- LOGIN -->
+    <section id="loginScreen" class="login-screen">
+        <div class="login-card">
+            <div class="logo">✦</div>
+            <h1>Welcome Back</h1>
+            <p>Mahnoor 2027 Admin Panel</p>
+
+            <form id="loginForm">
+                <label>Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Admin email" required>
+
+                <label>Password</label>
+                <input type="password" id="password"
+                    placeholder="Your password" required>
+
+                <button type="submit" id="loginBtn">
+                    Sign In →
+                </button>
+
+                <p id="loginMessage" class="message"></p>
+            </form>
+
+            <small>Private Administration Area</small>
+        </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <div id="dashboard" class="dashboard hidden">
+
+        <aside class="sidebar">
+            <div class="brand">
+                <span>✦</span>
+                <div>
+                    <h2>MAHNOOR</h2>
+                    <small>2027 ADMIN</small>
+                </div>
+            </div>
+
+            <nav>
+                <button class="nav-btn active"
+                    data-section="overview">⌂ Dashboard</button>
+
+                <button class="nav-btn"
+                    data-section="responses">♡ Responses</button>
+
+                <button class="nav-btn"
+                    data-section="feelings">✉ Feelings</button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>New Year 2027</p>
+                <button id="logoutBtn" class="logout-btn">
+                    ↪ Logout
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1 id="pageTitle">Dashboard</h1>
+                    <p>Welcome to your private control center.</p>
+                </div>
+                <div class="admin-avatar">A</div>
+            </header>
+
+            <!-- OVERVIEW -->
+            <section id="overviewSection" class="content-section">
+
+                <div class="welcome-box">
+                    <div>
+                        <span class="eyebrow">ADMIN OVERVIEW</span>
+                        <h2>Your Friendship Website</h2>
+                        <p>Manage responses and messages from one place.</p>
+                    </div>
+                    <div class="welcome-icon">💗</div>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <span>Total Responses</span>
+                        <h2 id="totalResponses">0</h2>
+                        <small>YES + NO</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Accepted</span>
+                        <h2 id="acceptedCount">0</h2>
+                        <small>YES responses</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Rejected</span>
+                        <h2 id="rejectedCount">0</h2>
+                        <small>NO responses</small>
+                    </div>
+
+                    <div class="stat-card">
+                        <span>Total Feelings</span>
+                        <h2 id="totalFeelings">0</h2>
+                        <small>Messages received</small>
+                    </div>
+
+                </div>
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <h2>Recent Responses</h2>
+                        <button class="view-btn"
+                            data-go="responses">View All →</button>
+                    </div>
+
+                    <div id="recentResponses" class="empty-state">
+                        Loading responses...
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-heading">
+                        <h2>Recent Feelings</h2>
+                        <button class="view-btn"
+                            data-go="feelings">View All →</button>
+                    </div>
+
+                    <div id="recentFeelings" class="empty-state">
+                        Loading feelings...
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- RESPONSES -->
+            <section id="responsesSection"
+                class="content-section hidden">
+
+                <div class="section-intro">
+                    <h2>Mahnoor's Responses 💗</h2>
+                    <p>See the answers submitted on your website.</p>
+                </div>
+
+                <div class="panel">
+                    <div id="allResponses" class="empty-state">
+                        Loading responses...
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- FEELINGS -->
+            <section id="feelingsSection"
+                class="content-section hidden">
+
+                <div class="section-intro">
+                    <h2>Feelings & Messages ✉</h2>
+                    <p>Messages submitted by Mahnoor.</p>
+                </div>
+
+                <div id="allFeelings" class="feelings-grid">
+                    <div class="empty-state">
+                        Loading feelings...
+                    </div>
+                </div>
+
+            </section>
+
+            <footer>
+                Made with care • Mahnoor New Year 2027
+            </footer>
+
+        </main>
+    </div>
+
+    <script type="module" src="admin.js"></script>
+
+</body>
+</html>
